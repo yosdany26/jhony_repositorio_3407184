@@ -1,0 +1,6 @@
+#no se deben incluir los entornos virtuales 
+.venv/
+
+#pycache
+__pycache__/
+
