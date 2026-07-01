@@ -1,6 +1,9 @@
-#no se deben incluir los entornos virtuales 
+# Entorno virtual
+venv/
 .venv/
 
-#pycache
+# Caché de Python
 __pycache__/
-
+**/__pycache__/
+# Archivos compilados de Python
+*.pyc
